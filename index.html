@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ketema Cafe & Restaurant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{background:#0b0b0b;color:#f5f5f5;overflow-x:hidden}
+img{max-width:100%;display:block}
+section{padding:80px 7%}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoomIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes slideLeft{from{opacity:0;transform:translateX(80px)}to{opacity:1;transform:translateX(0)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(0,0,0,0)}50%{box-shadow:0 10px 30px rgba(0,0,0,.12)}}
+
+.animate{animation:fadeUp 1s ease forwards}
+
+header{
+background:rgba(10,10,10,.95);color:#fff;
+position:fixed;top:0;left:0;width:100%;z-index:999;
+background:rgba(10,10,10,.95);backdrop-filter:blur(12px);
+padding:18px 7%;display:flex;justify-content:space-between;align-items:center;
+box-shadow:0 10px 30px rgba(0,0,0,.05)
+}
+.logo{font-size:28px;font-weight:800}
+nav a{text-decoration:none;color:#f5f5f5;margin-left:24px;font-weight:500}
+.call-btn{
+background:#c40000;color:#fff;padding:12px 22px;border-radius:40px;
+text-decoration:none;font-weight:700;animation:glow 2s infinite;transition:.4s;border:2px solid #0f7a0f
+}
+.call-btn:hover{transform:translateY(-4px) scale(1.03);background:#111;border-color:#c40000}
+
+.btn:hover{transform:translateY(-4px);background:#c40000;transition:.4s}
+.card:hover{transform:translateY(-8px);transition:.4s;box-shadow:0 20px 45px rgba(0,0,0,.08)}
+.menu-item:hover{transform:scale(1.02);transition:.35s;border-color:#0f7a0f}
+.logo{color:#ffd700}
+
+.hero h1 span{color:#ffd700}
+
+header.scrolled{box-shadow:0 14px 34px rgba(0,0,0,.08)}
+
+
+background:#111;color:#fff;padding:12px 22px;border-radius:40px;
+text-decoration:none;font-weight:600;animation:glow 2s infinite
+}
+
+.hero{
+min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;
+align-items:center;padding-top:140px;background:linear-gradient(to bottom,#fff,#f8fff8)
+}
+.hero h1{font-size:64px;line-height:1.1;margin-bottom:20px;color:#ffd700}
+.hero p{font-size:18px;color:#555;line-height:1.8;margin-bottom:30px}
+.hero-card{
+border-radius:28px;overflow:hidden;animation:float 4s infinite;
+box-shadow:0 20px 50px rgba(0,0,0,.08)
+}
+.btn{
+display:inline-block;padding:14px 28px;background:#111;color:#fff;
+text-decoration:none;border-radius:50px;font-weight:600
+}
+
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{
+background:#111;border:1px solid rgba(0,255,0,.15);color:#f5f5f5;
+background:#fff;border-radius:24px;padding:28px;
+box-shadow:0 15px 40px rgba(0,0,0,.05);animation:zoomIn 1s ease
+}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gallery img{
+scroll-margin-top:120px;
+box-shadow:0 20px 60px rgba(0,0,0,.45);
+height:260px;object-fit:cover;border-radius:22px;
+transition:.4s;animation:zoomIn 1s ease
+}
+.gallery img:hover{transform:scale(1.06)}
+
+.gallery img:nth-child(odd){animation:fadeUp 1.2s ease}
+.gallery img:nth-child(even){animation:slideLeft 1.2s ease}
+
+.gallery{perspective:1200px}
+.gallery img{transition:all .6s ease}
+.gallery img:target{transform:scale(1.08)}
+
+.menu-item{padding:22px;border:1px solid rgba(255,0,0,.25);background:#121212;border-radius:20px}
+.menu-item h3{margin-bottom:8px}
+
+.map iframe{width:100%;height:420px;border:none;border-radius:24px}
+
+footer{
+background:#050505;border-top:2px solid #0f7a0f;
+background:#111;color:#fff;text-align:center;padding:50px 7%
+}
+.small{font-size:14px;opacity:.9;margin-top:10px}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+.hero h1{font-size:42px}
+nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Ketema Cafe & Restaurant</div>
+<nav>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#location">Location</a>
+</nav>
+<a class="call-btn" href="tel:0911162696">Call Now: 091 116 2696</a>
+</header>
+
+<section class="hero">
+<div>
+<h1><span>Western Restaurant</span> Experience in Addis Ababa</h1>
+<p>Breakfast, lunch, dinner, premium coffee, great tea selection, takeaway, delivery, dine-in comfort, and late-night bites — all in one stylish destination made for every guest.</p>
+<a href="#gallery" class="btn">Explore Restaurant</a>
+</div>
+<div class="hero-card">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" onerror="this.style.display='none'" alt="restaurant">
+</div>
+</section>
+
+<section id="about">
+<div class="grid-3">
+<div class="card"><h2>Great Coffee</h2><p>Fresh coffee crafted for breakfast meetings, solo dining, and relaxed evening conversations.</p></div>
+<div class="card"><h2>All Day Dining</h2><p>Breakfast, lunch, dinner and quick bites with table service and comfortable dine-in experience.</p></div>
+<div class="card"><h2>Accessible & Convenient</h2><p>Wheelchair-accessible parking and toilet, takeaway and delivery options for everyone.</p></div>
+</div>
+</section>
+
+<section id="menu">
+<h2 style="font-size:42px;margin-bottom:30px">Popular Menu Highlights</h2>
+<div class="grid-3">
+<div class="menu-item"><h3>Signature Breakfast</h3><p>Fresh toast, eggs, coffee and seasonal fruits.</p></div>
+<div class="menu-item"><h3>Western Lunch Plate</h3><p>Chef special lunch with balanced flavor and presentation.</p></div>
+<div class="menu-item"><h3>Dinner Selection</h3><p>Premium dinner plates perfect for evening dining.</p></div>
+<div class="menu-item"><h3>Quick Bites</h3><p>Fast delicious small plates for busy customers.</p></div>
+<div class="menu-item"><h3>Tea Collection</h3><p>Rich tea selection served hot and fresh.</p></div>
+<div class="menu-item"><h3>Late Night Food</h3><p>Comfort food served when the city slows down.</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<style>
+.gallery img{position:relative}
+@media(min-width:900px){
+.gallery img{min-height:320px}
+}
+</style>
+<h2 style="font-size:42px;margin-bottom:30px">Restaurant Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1515669097368-22e68427d265?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+<img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&w=900&q=80" onerror="this.style.display='none'">
+</div>
+</section>
+
+<section id="location" class="map">
+<h2 style="font-size:42px;margin-bottom:30px">Live Location Map</h2>
+<iframe src="https://www.google.com/maps?q=8.987105,38.775285&z=18&output=embed"></iframe>
+</section>
+
+<footer>
+<h2>Ketema Cafe & Restaurant</h2>
+<p>Serving breakfast, lunch, dinner, takeaway, delivery and unforgettable coffee moments.</p>
+<p class="small">Website made by Nebbedin Website Development</p>
+</footer>
+
+</body>
+</html>
